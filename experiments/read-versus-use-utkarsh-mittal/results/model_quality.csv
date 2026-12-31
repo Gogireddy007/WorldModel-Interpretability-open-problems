@@ -1,0 +1,4 @@
+seed,error_1_step_px,error_10_steps_px,policy_A_stops_pct,policy_B_stops_pct
+0,0.31,2.04,100,8
+1,0.31,2.13,100,8
+2,0.30,1.97,100,9
