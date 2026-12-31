@@ -1,0 +1,5 @@
+variable,r2_mean,r2_min,r2_max,untrained_r2_mean,untrained_r2_min,untrained_r2_max
+position,0.91,0.90,0.91,0.14,0.13,0.15
+velocity,0.83,0.82,0.84,0.25,0.23,0.26
+target,0.37,0.36,0.38,0.00,-0.00,0.01
+colour,0.97,0.96,0.98,0.45,0.40,0.52

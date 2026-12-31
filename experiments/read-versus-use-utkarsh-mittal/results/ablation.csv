@@ -1,0 +1,16 @@
+seed,removed,velocity_r2_linear,velocity_r2_nonlinear,m_error_px,policy_A_stops_pct,policy_B_stops_pct
+0,nothing,0.83,0.86,0.38,100,8
+0,random directions,0.83,0.87,0.39,100,8
+0,colour direction,0.83,0.87,0.40,100,8
+0,velocity directions (LEACE),0.00,0.86,0.87,100,6
+0,"velocity, by still-ball memory",,,2.60,10,10
+1,nothing,0.84,0.87,0.37,100,8
+1,random directions,0.84,0.87,0.38,100,8
+1,colour direction,0.84,0.87,0.38,100,9
+1,velocity directions (LEACE),0.00,0.86,0.79,100,6
+1,"velocity, by still-ball memory",,,2.61,10,11
+2,nothing,0.82,0.86,0.36,100,9
+2,random directions,0.82,0.86,0.38,100,9
+2,colour direction,0.82,0.86,0.39,99,7
+2,velocity directions (LEACE),0.00,0.86,0.73,100,8
+2,"velocity, by still-ball memory",,,2.60,8,9
