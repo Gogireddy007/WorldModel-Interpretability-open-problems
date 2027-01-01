@@ -1,7 +1,7 @@
 """Plot P43 near-6% pair-budget recovery from committed per-seed curves.
 
 Run from the repository root:
-    python experiments/controlled_scaling/plot_scaling_figure.py
+    python experiments/p43-chaewon/plot_scaling_figure.py
 Requires matplotlib and numpy. Outputs PNG and SVG beside this script.
 """
 from pathlib import Path
